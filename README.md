@@ -57,7 +57,7 @@ This is my personal app showcase. **Most original code in the apps below is MIT-
   A matching game for grown-ups: no timer, no lives, no pressure. Flip cards, find the pairs and collect 56 characters at your own pace. Godot 4 and GDScript, no account, no analytics. MIT.
 - **[parlor-puzzles](https://github.com/VincentAZ/parlor-puzzles)** · Android · [Google Play](https://play.google.com/store/apps/details?id=com.parlor.puzzles)<br>
   Parlor Puzzles: twelve classic logic puzzles in one calm Android app. Kotlin, Jetpack Compose and Room; every level ships with a verified solution and your progress never leaves the phone. MIT.
-- **[Ringcraft](https://github.com/VincentAZ/ringcraft)** · Web · webcam or keyboard<br>
+- **[Ringcraft](https://github.com/VincentAZ/ringcraft)** · Web · [play it](https://ringcraft-rho.vercel.app)<br>
   Put your hands up: your webcam is the controller. A first-person boxing simulator in a browser tab. Throw a real jab, raise a real guard, slip a real punch against three AI boxers, under real rules with a referee's count and three judges. Tracking runs on your own machine and nothing is uploaded. No webcam? It all plays on the keyboard. MIT.
 - **[dino-pals](https://github.com/VincentAZ/dino-pals)** · Web / iPad · [play it](https://dino-pals-ai-learning-center.vercel.app)<br>
   Dino Pals: open-world dinosaur sandbox for a 3-year-old (iPad web app)
