@@ -29,6 +29,8 @@ This is my personal app showcase. **Most original code in the apps below is MIT-
   Give your character a direction. Build a performance. A local Linux studio for directing virtual humans with AI, composing reusable motion skills, and generating movement from text. NVIDIA Isaac Sim, skinned characters, and your choice of local or cloud assistant.
 - **[prompt-maker](https://github.com/VincentAZ/prompt-maker)**<br>
   Say what you want to see, in plain words, and get pictures and videos made on your own computer. It writes the prompt each model likes, keeps the same person from shot to shot and gives them a voice. Nothing leaves your machine unless you opt in, and it's free.
+- **[Scene Finder & Trimmer](https://github.com/VincentAZ/video-scene-finder-and-trimmer)**<br>
+  Describe a scene, get training clips. Point it at your videos, type “people in a park”, and a vision model from LM Studio finds every matching moment and cuts it into clips that Unsloth's MiniMax-H3 video trainer accepts as they are: 24 fps, one canvas, sound all the way through, never across a shot cut, a caption beside each clip. Runs on your own computer. MIT.
 - **[NewsletterCreator](https://github.com/VincentAZ/NewsletterCreator)** · [latest release](https://github.com/VincentAZ/NewsletterCreator/releases/latest)<br>
   Point it at your sources and get a newsletter back. AI on your own computer sorts the stories, drafts the edition and makes the pictures; hand the draft to Mailchimp or export HTML. Nothing leaves your machine unless you opt in. Free, no account.
 - **[clipdeck](https://github.com/VincentAZ/clipdeck)**<br>
