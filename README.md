@@ -13,6 +13,8 @@ This is my personal app showcase. **Most original code in the apps below is MIT-
 
 - **[Pulse](https://github.com/VincentAZ/pulse-monitor)**<br>
   Mission Center and nvtop in one window. A native GTK 4 system and GPU monitor for Linux: CPU, memory, disks, network, every GPU and every process touching a GPU, read straight from the kernel. Mounts drives from the disk page, no daemons, nothing leaves your machine. MIT.
+- **[Voice Dictate](https://github.com/VincentAZ/voice-dictate)**<br>
+  Talk, and the words appear as you say them, in its own window or typed into whichever app has focus. Always-on dictation for Linux that can only hear a real microphone: speaker and system audio are refused, and the routing is re-checked every few seconds. Whisper on your own GPU, a transcript saved as you speak, nothing leaves your machine. MIT.
 - **[Desktop Buddy](https://github.com/VincentAZ/Desktop-Buddy)**<br>
   Tell your Linux desktop what you want done. A native, local-first AI assistant for GNOME that works with files, apps, browsers, terminals, images and your screen—with your choice of cloud or local model.
 - **[GNOME Text Editor Enhanced](https://github.com/VincentAZ/gnome-text-editor-enhanced)**<br>
